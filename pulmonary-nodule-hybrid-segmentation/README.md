@@ -92,3 +92,9 @@ If you use this code, please cite the associated research manuscript once its pu
 ## License
 
 No open-source license has been applied yet. Add a license only after the authors have agreed on the terms under which this code may be reused.
+
+## Authors
+
+- Joshua Jebaraj W
+- Hari Vignesh M
+- Rampriya R S
