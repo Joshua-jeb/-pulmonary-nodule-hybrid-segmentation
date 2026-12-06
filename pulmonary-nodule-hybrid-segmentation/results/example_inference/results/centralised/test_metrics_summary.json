@@ -1,0 +1,21 @@
+{
+    "test_samples": 2111,
+    "threshold": 0.5,
+    "mean_image_dice": 0.7430649347337375,
+    "median_image_dice": 0.8176352977752686,
+    "std_image_dice": 0.21755370155221812,
+    "mean_image_iou": 0.6298277012922787,
+    "median_image_iou": 0.691525399684906,
+    "pooled_pixel_dice": 0.8019162817720773,
+    "pooled_pixel_iou": 0.6693324260830338,
+    "pixel_precision": 0.8505672273214081,
+    "pixel_recall": 0.7585297193818843,
+    "pixel_specificity": 0.9988436108791807,
+    "pixel_accuracy": 0.9967762288681308,
+    "TP": 1410596,
+    "FP": 247822,
+    "FN": 449049,
+    "TN": 214058933,
+    "best_validation_epoch": 10,
+    "best_validation_dice": 0.7615987205506297
+}

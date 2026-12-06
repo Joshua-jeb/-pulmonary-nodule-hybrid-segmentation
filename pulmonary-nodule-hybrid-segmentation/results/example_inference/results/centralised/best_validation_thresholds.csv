@@ -1,0 +1,4 @@
+Model,Threshold,Mean_Dice
+Proposed Hybrid,0.9,0.7206434271299271
+U-Net,0.9,0.7453320242462654
+U-Net++,0.9,0.7390512935949161

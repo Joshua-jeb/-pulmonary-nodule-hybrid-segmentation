@@ -1,0 +1,2 @@
+Evaluated_Annotations,Mean_Dice,Median_Dice,Zero_Dice_Count,Dice_Below_0.5,Dice_At_Least_0.75,Mean_GT_Area_Pixels,Median_GT_Area_Pixels
+1007,0.747262013101444,0.8100558659104741,3,98,674,569.9424031777558,294.0
