@@ -3,9 +3,12 @@ message: "If you use this software in your research, please cite this repository
 type: software
 title: "Hybrid Deep Learning Framework for Pulmonary Nodule Segmentation"
 authors:
-  - name: "Joshua Jebaraj W"
-  - name: "Hari Vignesh M"
-  - name: "Rampriya R S"
+  - family-names: "Jebaraj W"
+    given-names: "Joshua"
+  - family-names: "M"
+    given-names: "Hari Vignesh"
+  - family-names: "R S"
+    given-names: "Rampriya"
 version: 1.0.0
 abstract: >
   A research implementation of a hybrid deep learning framework for
