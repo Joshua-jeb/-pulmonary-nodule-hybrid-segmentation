@@ -1,0 +1,4 @@
+Round,Validation_Dice,Validation_IoU,Validation_Precision,Validation_Recall,Validation_Specificity
+1,73.862,62.083,77.755,78.735,99.853
+2,74.45,62.788,77.834,79.665,99.846
+3,74.694,63.15,78.735,79.561,99.843
